@@ -48,7 +48,7 @@ You need [Python](https://www.python.org/downloads/) 3.10 or newer and [Git](htt
 1. Download the project:
 
    ```
-   git clone https://github.com/MinaWagihz/Panorama-Stitching-Using-Harris-and-SIFT.git
+   git clone https://github.com/University-Projectz/Panorama-Stitching-Using-Harris-and-SIFT.git
    cd Panorama-Stitching-Using-Harris-and-SIFT
    ```
 
